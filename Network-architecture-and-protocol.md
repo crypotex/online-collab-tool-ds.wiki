@@ -1,0 +1,1 @@
+Design the system architecture with all its component. Design a protocol for the system’s components . Express your protocol as a state machine.
