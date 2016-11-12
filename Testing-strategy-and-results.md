@@ -1,0 +1,1 @@
+you should adopt a testing strategy (by determining in which order you will test your components, how you will derive test cases, what level of coverage you plan to achieve, how you will test the user interface, etc). Please justify your strategy in the report. 
