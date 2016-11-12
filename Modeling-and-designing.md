@@ -1,0 +1,1 @@
+You can choose any tool that can help you in creating your object models, sequence diagrams, UML diagram, etc. Make sure you define clearly and carefully what the collaborative text editor is. Please document all your process in modeling and making decision and why; in all the case you will need it for deliverables.
