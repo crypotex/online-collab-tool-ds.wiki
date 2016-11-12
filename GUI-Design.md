@@ -1,0 +1,1 @@
+Sketch your user interface and its different screens and dialogs. This step will also allow you to discover the structure and the flow of your interface.
