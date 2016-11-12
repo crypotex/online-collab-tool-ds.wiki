@@ -1,0 +1,1 @@
+At this level you may use object model and model dependency diagram to help you define the pattern, how to handle the concurrency design, and make it easy during testing step.
